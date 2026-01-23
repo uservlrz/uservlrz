@@ -25,7 +25,7 @@
 ---
 
 ## 🛠 Projetos & Experiência
-
+- Experiencia com C, C++
 - Desenvolvimento de webapps e sites com **React**, **Node.js**, **TypeScript**
 - Integração de IA com **LangChain** para automação e análise de dados  
 - Criação de sistemas desktop em **Java** e **Python** com GUI  
