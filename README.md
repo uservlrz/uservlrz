@@ -1,11 +1,11 @@
-# 👋 Opa, sou o Davi!
+# Opa, sou o Davi!
 
-🎓 **Engenharia da Computação — 7º período na PUC Goiás**  
-💻 Apaixonado por desenvolvimento, IA e novas tecnologias.
+ **Engenharia da Computação — 8º período na PUC Goiás**  
+ Apaixonado por desenvolvimento, IA e novas tecnologias.
 
 ---
 
-## 🚀 Tecnologias & Ferramentas
+## Tecnologias & Ferramentas
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -24,7 +24,7 @@
 
 ---
 
-## 🛠 Projetos & Experiência
+## Projetos & Experiência
 - Experiencia com C, C++
 - Desenvolvimento de webapps e sites com **React**, **Node.js**, **TypeScript**
 - Integração de IA com **LangChain** para automação e análise de dados  
@@ -33,13 +33,13 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=uservlrz&layout=compact&theme=radical)  
 
 ---
 
-## 🌐 Contato
+## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/davi-valerio)  
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uservlrz)  
