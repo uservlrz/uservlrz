@@ -99,19 +99,19 @@ davi = {
       Pipeline completo de calibração radiométrica, segmentação de ROI (Hough), filtragem quimiométrica, redução de &gt;80% das bandas e classificação multivariada com <b>GroupKFold</b>.
     </td>
     <td width="50%" valign="top">
-      <b>Pipeline ETL de Análise Financeira Automatizada</b><br/>
+      <a href="https://github.com/uservlrz/etl-analise-financeira"><b>Pipeline ETL de Análise Financeira Automatizada</b></a><br/>
       <sub><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>OpenPyXL</code> <code>SQL</code> <code>ML</code></sub><br/><br/>
       Ingestão de extratos bancários, categorização automática com Machine Learning, análise estatística, detecção de anomalias e geração automática de KPIs gerenciais.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>Agente de IA para Atendimento Médico Contextual</b><br/>
+      <a href="https://github.com/uservlrz/agente-ia-rag-clinica"><b>Agente de IA para Atendimento Médico Contextual</b></a><br/>
       <sub><code>Python</code> <code>LangChain</code> <code>OpenAI API</code> <code>RAG</code> <code>SQL</code></sub><br/><br/>
       Agente conversacional com memória contextual, extração automática de dados estruturados, classificação semântica e persistência em banco de dados relacional.
     </td>
     <td width="50%" valign="top">
-      <b>Extração de Dados em PDFs com IA & Competições Kaggle</b><br/>
+      <a href="https://github.com/uservlrz/ML-aluguel"><b>Competições Kaggle & Machine Learning</b></a> · <a href="https://github.com/uservlrz/ai-service"><b>Microsserviço de IA/NLP</b></a><br/>
       <sub><code>Python</code> <code>OCR</code> <code>OpenAI GPT</code> <code>Node.js</code> <code>Ensemble Learning</code></sub><br/><br/>
       Extração de documentos não estruturados com OCR + enriquecimento via LLMs em API REST; além de soluções tabulares no <b>Kaggle</b> com foco em EDA e otimização de modelos.
     </td>
