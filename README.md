@@ -1,126 +1,155 @@
-    # Opa, sou o Davi Valério!
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=210&section=header&text=Davi%20Val%C3%A9rio&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cientista%20de%20Dados%20%7C%20Analista%20de%20Dados%20%7C%20Machine%20Learning%20%26%20LLMs&descAlignY=60&descSize=17" width="100%" />
 
-    **Cientista de Dados & Analista de Dados | Python · SQL · Machine Learning · ETL · BI · LLMs**
-    Graduando em **Engenharia da Computação — 8º período na PUC Goiás** (2023–2027), com ênfase em Inteligência
-    Artificial, Machine Learning e Análise Estatística.
+  <a href="https://github.com/uservlrz">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=780&height=45&lines=Engenharia+da+Computa%C3%A7%C3%A3o+%E2%80%94+8%C2%BA+Per%C3%ADodo+(PUC+Goi%C3%A1s);Pesquisador+FAPEG+(AKCIT%2FEMBRAPII)+%26+PIBIC+(LCC+PUC+Goi%C3%A1s);Python+%E2%80%A2+SQL+%E2%80%A2+Machine+Learning+%E2%80%A2+ETL+%E2%80%A2+BI+%E2%80%A2+LLMs;1%C2%BA+Lugar+no+Desafio+de+Modelagem+Matem%C3%A1tica+%E2%80%94+PUC+Goi%C3%A1s" alt="Typing SVG" />
+  </a>
 
-    - Pesquisador Bolsista FAPEG no **AKCIT (Centro de Competência EMBRAPII)** e em Iniciação Científica (PIBIC) no
-    **Laboratório de Computação Científica (LCC – PUC Goiás)**
-    - **1º Lugar no Desafio de Modelagem Matemática** — X Congresso de Ciência, Tecnologia e Inovação da PUC Goiás
-    - Experiência prática em **pipelines ETL, modelagem preditiva, análise exploratória (EDA), visão computacional e
-    Agentes de IA (LangChain / OpenAI / RAG)**
-    - Inglês Avançado (Cultura Inglesa — PLUS UPPER) com vivência em ambiente técnico remoto internacional
+  <p>
+    <a href="https://br.linkedin.com/in/davi-valerio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="https://github.com/uservlrz"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <a href="mailto:davivaleriol@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <img src="https://img.shields.io/badge/Goi%C3%A2nia%2C%20GO-0F172A?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Ingl%C3%AAs-Avan%C3%A7ado-0284C7?style=for-the-badge" />
+  </p>
+</div>
 
-    ---
+---
 
-    ## Tecnologias & Ferramentas
+### Sobre Mim
 
-    ### Ciência de Dados, Estatística & Machine Learning
-    ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-    ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-    ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-    ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-    ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=
-    white)
-    ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-    ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-    ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-    ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+```python
+davi = {
+    "perfil": "Cientista de Dados & Analista de Dados",
+    "formacao": "Engenharia da Computação — PUC Goiás (2023–2027)",
+    "pesquisa": [
+        "Bolsista FAPEG — AKCIT (Centro de Competência EMBRAPII)",
+        "Iniciação Científica PIBIC — LCC (PUC Goiás)"
+    ],
+    "foco": ["Machine Learning", "Análise Estatística & EDA", "Pipelines ETL", "Visão Computacional", "LLMs & RAG"],
+    "destaque": "1º Lugar — Desafio de Modelagem Matemática (PUC Goiás)",
+    "idiomas": {"Português": "Nativo", "Inglês": "Avançado (Cultura Inglesa — PLUS UPPER)"}
+}
+```
 
-    ### IA Generativa, LLMs & Automação
-    ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-    ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
-    ![RAG](https://img.shields.io/badge/RAG%20%26%20Agentes%20de%20IA-6A1B9A?style=for-the-badge)
-    ![OCR](https://img.shields.io/badge/OCR%20%26%20RPA-2E7D32?style=for-the-badge)
+---
 
-    ### Engenharia de Dados, Bancos & BI
-    ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-    ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-    ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-    ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-    ![Excel &
-    OpenPyXL](https://img.shields.io/badge/Excel%20Avan%C3%A7ado%20%7C%20OpenPyXL-217346?style=for-the-badge)
+### Stack Tecnológica
 
-    ### Desenvolvimento, Cloud & Versionamento
-    ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-    ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-    ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-    ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-    ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-    ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-    ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<div align="center">
 
-    ---
+| Área | Tecnologias & Ferramentas |
+| :--- | :--- |
+| **Ciência de Dados & ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white) |
+| **IA Generativa & Automação** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20%26%20Agentes%20de%20IA-6A1B9A?style=for-the-badge) ![OCR](https://img.shields.io/badge/OCR%20%26%20RPA-0F766E?style=for-the-badge) |
+| **Dados, Bancos & BI** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Excel & OpenPyXL](https://img.shields.io/badge/Excel%20Avan%C3%A7ado%20%7C%20OpenPyXL-217346?style=for-the-badge) |
+| **Engenharia & Cloud** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
-    ## Experiência & Pesquisa
+</div>
 
-    - **Pesquisador em Ciência de Dados, ML e IA (Bolsista FAPEG) — AKCIT (EMBRAPII)** & **Bolsista IC PIBIC — LCC
-    (PUC Goiás)**
-      Desenvolvimento de pipelines em Python para **Imagens Hiperespectrais (HSI)** visando detecção rápida de
-      resistência antimicrobiana (*S. aureus* MRSA/MSSA e *E. coli*, `< 2h` vs. `18–24h` do padrão-ouro). Envolve
-      calibração radiométrica, segmentação de ROI via **OpenCV (Hough)**, filtragem espectral (**MSC, SNV,
-      Savitzky-Golay, Normalização Vetorial**), seleção de bandas via **PLS-VIP / iPLS / Algoritmos Genéticos** (`>
-      80%` de redução, `< 20 bandas`) e classificação **SVM (RBF + Grid Search)** e **PLS-DA** com validação cruzada
-      `k-fold / GroupKFold` sem *data leakage*.
+---
 
-    - **Cientista de Dados / Machine Learning (Bootcamp) — FlyRank AI *(Chicago, EUA · Remoto)***
-      EDA, estatística aplicada, *feature engineering*, otimização de hiperparâmetros e validação de modelos
-      preditivos (classificação e regressão) com geração automatizada de insights *data-driven*.
+### Experiência & Pesquisa
 
-    - **Analista de Dados Jr / Desenvolvedor Python e IA — Clínica Paulo Godoi**
-      Pipeline ETL financeiro automatizado em Python (**Pandas, NumPy, SQL, OpenPyXL**) para ingestão de extratos
-      bancários, categorização com ML, detecção de anomalias e relatórios gerenciais/KPIs. Criação de **Agente de IA
-      conversacional** (**LangChain, OpenAI API, RAG**) e deploy serverless (**Vercel**) de APIs REST.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Pesquisador em Ciência de Dados, ML e IA (FAPEG)</h4>
+      <sub><b>AKCIT (EMBRAPII) & LCC – PUC Goiás (PIBIC)</b> • <i>2026 – Atual</i></sub><br/><br/>
+      • Pipelines em <b>Python</b> para <b>Imagens Hiperespectrais (HSI)</b> na detecção rápida de resistência antimicrobiana (<i>&lt; 2h</i> vs. <i>18–24h</i>).<br/>
+      • Segmentação de ROI com <b>OpenCV (Hough)</b> e filtragem espectral (<b>MSC, SNV, Savitzky-Golay, Normalização Vetorial</b>) sem <i>data leakage</i>.<br/>
+      • Redução de dimensionalidade <b>&gt; 80% (&lt; 20 bandas)</b> via <b>PLS-VIP, iPLS e Algoritmos Genéticos</b>.<br/>
+      • Classificadores <b>SVM (RBF + Grid Search)</b> e <b>PLS-DA</b> com validação <b>GroupKFold</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Cientista de Dados / ML (Bootcamp)</h4>
+      <sub><b>FlyRank AI</b> • <i>Chicago, EUA (Remoto) · Jun – Set 2026</i></sub><br/><br/>
+      • Análise exploratória e estatística (<b>EDA</b>) com <b>Pandas, NumPy, Scikit-learn, Matplotlib e Seaborn</b>.<br/>
+      • Pré-processamento, limpeza, <b>Feature Engineering</b> e seleção de variáveis ponta a ponta.<br/>
+      • Otimização de hiperparâmetros e validação de modelos de classificação e regressão com geração automatizada de insights <i>data-driven</i>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Analista de Dados Jr / Dev Python e IA</h4>
+      <sub><b>Clínica Paulo Godoi</b> • <i>Mai – Nov 2025</i></sub><br/><br/>
+      • <b>Pipeline ETL</b> automatizado em Python (<b>Pandas, NumPy, SQL, OpenPyXL</b>) para conciliação bancária, categorização com ML e detecção de anomalias.<br/>
+      • Dashboards e KPIs financeiros gerenciais automatizados.<br/>
+      • <b>Agente de IA conversacional</b> com <b>LangChain, OpenAI API e RAG</b> + deploy serverless (<b>Vercel</b>) de APIs REST.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Estagiário de Análise de Dados e Automação (IA)</h4>
+      <sub><b>TOP Construtora e Incorporadora</b> • <i>Dez 2023 – Mai 2025</i></sub><br/><br/>
+      • Coleta, limpeza, tratamento e análise de dados operacionais para áreas de negócio.<br/>
+      • Automação de processos internos em <b>Python, SQL, JavaScript e Node.js</b>.<br/>
+      • Pipelines de <b>OCR</b> para documentos/PDFs e integração de <b>LLMs (OpenAI API)</b> e APIs REST.
+    </td>
+  </tr>
+</table>
 
-    - **Estagiário de Análise de Dados e Automação (IA) — TOP Construtora e Incorporadora**
-      Análise de dados operacionais, automação de processos internos (**Python, SQL, Node.js**), pipelines de **OCR**
-      para documentos/PDFs e integração de APIs REST e LLMs.
+---
 
-    ---
+### Projetos de Dados & IA em Destaque
 
-    ## Projetos de Dados & IA em Destaque
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Seleção de Bandas Espectrais & ML em HSI</b><br/>
+      <sub><code>Python</code> <code>SciPy</code> <code>Scikit-learn</code> <code>OpenCV</code> <code>PLS-VIP</code> <code>SVM</code></sub><br/><br/>
+      Pipeline completo de calibração radiométrica, segmentação de ROI (Hough), filtragem quimiométrica, redução de &gt;80% das bandas e classificação multivariada com <b>GroupKFold</b>.
+    </td>
+    <td width="50%" valign="top">
+      <b>Pipeline ETL de Análise Financeira Automatizada</b><br/>
+      <sub><code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>OpenPyXL</code> <code>SQL</code> <code>ML</code></sub><br/><br/>
+      Ingestão de extratos bancários, categorização automática com Machine Learning, análise estatística, detecção de anomalias e geração automática de KPIs gerenciais.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Agente de IA para Atendimento Médico Contextual</b><br/>
+      <sub><code>Python</code> <code>LangChain</code> <code>OpenAI API</code> <code>RAG</code> <code>SQL</code></sub><br/><br/>
+      Agente conversacional com memória contextual, extração automática de dados estruturados, classificação semântica e persistência em banco de dados relacional.
+    </td>
+    <td width="50%" valign="top">
+      <b>Extração de Dados em PDFs com IA & Competições Kaggle</b><br/>
+      <sub><code>Python</code> <code>OCR</code> <code>OpenAI GPT</code> <code>Node.js</code> <code>Ensemble Learning</code></sub><br/><br/>
+      Extração de documentos não estruturados com OCR + enriquecimento via LLMs em API REST; além de soluções tabulares no <b>Kaggle</b> com foco em EDA e otimização de modelos.
+    </td>
+  </tr>
+</table>
 
-    - **Seleção Otimizada de Bandas Espectrais e Modelagem Preditiva em HSI** *(Python · SciPy · Scikit-learn ·
-    OpenCV · SVM · PLS-DA · PLS-VIP)*
-      Pipeline completo de pré-processamento quimiométrico, redução de dimensionalidade (`> 80%`) e classificação
-      multivariada com validação rigorosa `GroupKFold`.
-    - **Pipeline ETL de Análise Financeira Automatizada** *(Python · Pandas · NumPy · OpenPyXL · SQL · ML)*
-      Ingestão de extratos bancários, categorização automática, análise estatística descritiva, detecção de anomalias
-      e geração automática de KPIs gerenciais.
-    - **Agente de IA para Atendimento Médico Contextual** *(Python · LangChain · OpenAI API · RAG · SQL)*
-      Agente conversacional com memória contextual, extração automática de dados, classificação semântica e
-      persistência em banco relacional.
-    - **Sistema de Extração de Dados em PDFs com IA** *(Python · OCR · OpenAI GPT · Prompt Engineering · Node.js)*
-      Extração de dados não estruturados com OCR, enriquecimento semântico via LLMs e disponibilização em API REST.
-    - **Competições de Machine Learning (Kaggle)** *(Python · Scikit-learn · Feature Engineering · Ensemble
-    Learning)*
-      Resolução de problemas tabulares com foco em EDA, engenharia de atributos, validação cruzada e otimização de
-      modelos.
+---
 
-    ---
+<details>
+  <summary><b>Reconhecimentos & Certificações (clique para expandir)</b></summary>
+  <br/>
 
-    ## Reconhecimentos & Certificações
+  - **1º Lugar** — Desafio de Modelagem Matemática (X Congresso de Ciência, Tecnologia e Inovação — PUC Goiás)
+  - **Agentes de Inteligência Artificial** — Centro de Competência EMBRAPII – AKCIT
+  - **Resolução de Problemas com Processamento de Linguagem Natural (PLN / NLP)** — Centro de Competência EMBRAPII – AKCIT
+  - **Machine Learning e Inteligência Artificial** — Asimov Academy
+  - **Modelos de Classificação e Regressão em Machine Learning** — Asimov Academy
+  - **Árvores de Decisão e Ensemble Learning** — Asimov Academy
+  - **Python para Análise de Dados** — Hashtag Treinamentos
+</details>
 
-    - **1º Lugar** — Desafio de Modelagem Matemática (X Congresso de Ciência, Tecnologia e Inovação — PUC Goiás)
-    - **Agentes de Inteligência Artificial** & **Resolução de Problemas com PLN / NLP** — AKCIT (EMBRAPII)
-    - **Machine Learning e IA**, **Modelos de Classificação e Regressão** & **Árvores de Decisão e Ensemble
-    Learning** — Asimov Academy
-    - **Python para Análise de Dados** — Hashtag Treinamentos
+---
 
-    ---
+### Métricas & Atividade no GitHub
 
-    ## GitHub Stats
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=uservlrz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uservlrz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+</div>
 
-    ![Top
-    Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=uservlrz&layout=compact&theme=radical)
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=uservlrz&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" />
+</div>
 
-    ---
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uservlrz&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="98%" />
+</div>
 
-    ## Contato
-
-    [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](htt
-    ps://br.linkedin.com/in/davi-valerio)
-    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://g
-    ithub.com/uservlrz)
-    [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daviv
-    aleriol@gmail.com)
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0B1120&height=110&section=footer" width="100%" />
+</div>
