@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=210&section=header&text=Davi%20Val%C3%A9rio&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cientista%20de%20Dados%20%7C%20Analista%20de%20Dados%20%7C%20Machine%20Learning%20%26%20LLMs&descAlignY=60&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1D4ED8,100:06B6D4&height=210&section=header&text=Davi%20Val%C3%A9rio&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cientista%20de%20Dados%20%E2%80%A2%20Analista%20de%20Dados%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20LLMs&descAlignY=60&descSize=17" width="100%" />
 
   <a href="https://github.com/uservlrz">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=780&height=45&lines=Engenharia+da+Computa%C3%A7%C3%A3o+%E2%80%94+8%C2%BA+Per%C3%ADodo+(PUC+Goi%C3%A1s);Pesquisador+FAPEG+(AKCIT%2FEMBRAPII)+%26+PIBIC+(LCC+PUC+Goi%C3%A1s);Python+%E2%80%A2+SQL+%E2%80%A2+Machine+Learning+%E2%80%A2+ETL+%E2%80%A2+BI+%E2%80%A2+LLMs;1%C2%BA+Lugar+no+Desafio+de+Modelagem+Matem%C3%A1tica+%E2%80%94+PUC+Goi%C3%A1s" alt="Typing SVG" />
@@ -144,10 +144,6 @@ davi = {
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=uservlrz&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uservlrz&bg_color=0D1117&color=38BDF8&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="98%" />
 </div>
 
 <div align="center">
