@@ -111,9 +111,9 @@ davi = {
       Agente conversacional com busca vetorial híbrida (embeddings + similaridade de cosseno), fallback GPT, memória contextual e triagem automatizada via WhatsApp.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/uservlrz/ML-aluguel"><b>Competições Kaggle & Machine Learning</b></a> · <a href="https://github.com/uservlrz/ai-service"><b>Microsserviço de IA/NLP</b></a><br/>
-      <sub><code>Python</code> <code>OCR</code> <code>OpenAI GPT</code> <code>Node.js</code> <code>Ensemble Learning</code></sub><br/><br/>
-      Extração de documentos não estruturados com OCR + enriquecimento via LLMs em API REST; além de soluções tabulares no <b>Kaggle</b> com foco em EDA e otimização de modelos.
+      <a href="https://github.com/uservlrz/extracao-dados-pdf-ocr-ia"><b>Extração de Dados em PDFs com OCR & IA</b></a> · <a href="https://github.com/uservlrz/ML-aluguel"><b>Kaggle & ML</b></a><br/>
+      <sub><code>Node.js</code> <code>Express</code> <code>React</code> <code>OCR</code> <code>OpenAI API</code> <code>Python</code> <code>Scikit-learn</code></sub><br/><br/>
+      Pipeline full stack de extração de dados em PDFs com OCR (Google Cloud Vision) + enriquecimento semântico via OpenAI API; além de soluções tabulares no <b>Kaggle</b> com foco em EDA e otimização de modelos.
     </td>
   </tr>
 </table>
