@@ -94,7 +94,7 @@ davi = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>Seleção de Bandas Espectrais & ML em HSI</b><br/>
+      <a href="https://github.com/uservlrz/hsi-band-selection-amr"><b>Seleção de Bandas Espectrais & ML em HSI</b></a><br/>
       <sub><code>Python</code> <code>SciPy</code> <code>Scikit-learn</code> <code>OpenCV</code> <code>PLS-VIP</code> <code>SVM</code></sub><br/><br/>
       Pipeline completo de calibração radiométrica, segmentação de ROI (Hough), filtragem quimiométrica, redução de &gt;80% das bandas e classificação multivariada com <b>GroupKFold</b>.
     </td>
