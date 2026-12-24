@@ -42,7 +42,7 @@ davi = {
 | :--- | :--- |
 | **Ciência de Dados & ML** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge) ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white) |
 | **IA Generativa & Automação** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20%26%20Agentes%20de%20IA-6A1B9A?style=for-the-badge) ![OCR](https://img.shields.io/badge/OCR%20%26%20RPA-0F766E?style=for-the-badge) |
-| **Dados, Bancos & BI** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Excel & OpenPyXL](https://img.shields.io/badge/Excel%20Avan%C3%A7ado%20%7C%20OpenPyXL-217346?style=for-the-badge) |
+| **Dados, Bancos & BI** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Excel & OpenPyXL](https://img.shields.io/badge/Excel%20Intermedi%C3%A1rio%20%7C%20OpenPyXL-217346?style=for-the-badge) |
 | **Engenharia & Cloud** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
 </div>
@@ -71,14 +71,14 @@ davi = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Analista de Dados Jr / Dev Python e IA</h4>
+      <h4>Desenvolvedor / Engenheiro de IA Jr</h4>
       <sub><b>Clínica Paulo Godoi</b> • <i>Mai – Nov 2025</i></sub><br/><br/>
       • <b>Pipeline ETL</b> automatizado em Python (<b>Pandas, NumPy, SQL, OpenPyXL</b>) para conciliação bancária, categorização com ML e detecção de anomalias.<br/>
       • Dashboards e KPIs financeiros gerenciais automatizados.<br/>
-      • <b>Agente de IA conversacional</b> com <b>LangChain, OpenAI API e RAG</b> + deploy serverless (<b>Vercel</b>) de APIs REST.
+      • <b>Agente de IA conversacional</b> com <b>OpenAI API, Embeddings/RAG e LangChain</b> + deploy serverless (<b>Vercel</b>) de APIs REST.
     </td>
     <td width="50%" valign="top">
-      <h4>Estagiário de Análise de Dados e Automação (IA)</h4>
+      <h4>Estagiário de Desenvolvimento e Automação (IA)</h4>
       <sub><b>TOP Construtora e Incorporadora</b> • <i>Dez 2023 – Mai 2025</i></sub><br/><br/>
       • Coleta, limpeza, tratamento e análise de dados operacionais para áreas de negócio.<br/>
       • Automação de processos internos em <b>Python, SQL, JavaScript e Node.js</b>.<br/>
@@ -107,8 +107,8 @@ davi = {
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/uservlrz/agente-ia-rag-clinica"><b>Agente de IA para Atendimento Médico Contextual</b></a><br/>
-      <sub><code>Python</code> <code>LangChain</code> <code>OpenAI API</code> <code>RAG</code> <code>SQL</code></sub><br/><br/>
-      Agente conversacional com memória contextual, extração automática de dados estruturados, classificação semântica e persistência em banco de dados relacional.
+      <sub><code>Node.js</code> <code>Express</code> <code>OpenAI Embeddings</code> <code>RAG</code> <code>GPT</code></sub><br/><br/>
+      Agente conversacional com busca vetorial híbrida (embeddings + similaridade de cosseno), fallback GPT, memória contextual e triagem automatizada via WhatsApp.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/uservlrz/ML-aluguel"><b>Competições Kaggle & Machine Learning</b></a> · <a href="https://github.com/uservlrz/ai-service"><b>Microsserviço de IA/NLP</b></a><br/>
